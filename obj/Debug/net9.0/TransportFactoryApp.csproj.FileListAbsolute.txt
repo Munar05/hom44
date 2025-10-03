@@ -1,0 +1,14 @@
+C:\Users\Munar\RiderProjects\hom4\bin\Debug\net9.0\TransportFactoryApp.exe
+C:\Users\Munar\RiderProjects\hom4\bin\Debug\net9.0\TransportFactoryApp.deps.json
+C:\Users\Munar\RiderProjects\hom4\bin\Debug\net9.0\TransportFactoryApp.runtimeconfig.json
+C:\Users\Munar\RiderProjects\hom4\bin\Debug\net9.0\TransportFactoryApp.dll
+C:\Users\Munar\RiderProjects\hom4\bin\Debug\net9.0\TransportFactoryApp.pdb
+C:\Users\Munar\RiderProjects\hom4\obj\Debug\net9.0\TransportFactoryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Munar\RiderProjects\hom4\obj\Debug\net9.0\TransportFactoryApp.AssemblyInfoInputs.cache
+C:\Users\Munar\RiderProjects\hom4\obj\Debug\net9.0\TransportFactoryApp.AssemblyInfo.cs
+C:\Users\Munar\RiderProjects\hom4\obj\Debug\net9.0\TransportFactoryApp.csproj.CoreCompileInputs.cache
+C:\Users\Munar\RiderProjects\hom4\obj\Debug\net9.0\TransportFactoryApp.dll
+C:\Users\Munar\RiderProjects\hom4\obj\Debug\net9.0\refint\TransportFactoryApp.dll
+C:\Users\Munar\RiderProjects\hom4\obj\Debug\net9.0\TransportFactoryApp.pdb
+C:\Users\Munar\RiderProjects\hom4\obj\Debug\net9.0\TransportFactoryApp.genruntimeconfig.cache
+C:\Users\Munar\RiderProjects\hom4\obj\Debug\net9.0\ref\TransportFactoryApp.dll
